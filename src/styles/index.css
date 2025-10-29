@@ -1,0 +1,10 @@
+/* Tailwind Base Layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: global style reset and font */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
